@@ -37,6 +37,8 @@ import com.example.game_engine.objects.persons.Archer
 import com.example.game_engine.objects.persons.Warrior
 import com.example.game_engine.objects.support.Field
 import com.example.game_engine.objects.support.LevelOption
+import com.example.navigation.NavDirection
+import com.example.navigation.NavigationManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel
@@ -49,6 +51,8 @@ import javax.inject.Inject
 class LevelModel @Inject constructor(
     private val soundController: SoundController,
 //    private val roomDataRepository: RoomDataRepository,
+    private val navigationManager: NavigationManager,
+    private val navDirection: NavDirection,
     val screenSize: ScreenSize,
     private val objectBuilder: ObjectBuilder,
     private val travelController: TravelController,
@@ -340,10 +344,7 @@ class LevelModel @Inject constructor(
         savePlayerOnOutLevel()
         gameOver()
         viewModelScope.cancel()
-//        navigation.getNavController().navigate(Routes.HomeScreen.route) {
-//            popUpTo(Routes.HomeScreen.route)
-//            launchSingleTop = true
-//        }
+        navigationManager.navigate(navDirection.homeScreen)
         soundController.playMainTheme()
     }
 
