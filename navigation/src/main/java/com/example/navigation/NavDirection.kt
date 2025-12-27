@@ -1,7 +1,6 @@
 package com.example.navigation
 
 import androidx.navigation.NamedNavArgument
-import kotlinx.serialization.Serializable
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -16,4 +15,25 @@ class NavDirection @Inject constructor() {
         override val arguments = emptyList<NamedNavArgument>()
         override val destination = "home"
     }
+
+    val startGame = object : NavigationCommand {
+        override val arguments = emptyList<NamedNavArgument>()
+        override val destination = "startGame"
+    }
+
+    val players = object : NavigationCommand {
+        override val arguments = emptyList<NamedNavArgument>()
+        override val destination = "players"
+    }
+
+    val playersRecords = object : NavigationCommand {
+        override val arguments = emptyList<NamedNavArgument>()
+        override val destination = "playersRecords"
+    }
+
+    val info = object : NavigationCommand {
+        override val arguments = emptyList<NamedNavArgument>()
+        override val destination = "info"
+    }
+
 }

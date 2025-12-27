@@ -7,11 +7,14 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.collectAsState
 import com.example.castledefense.ui.theme.CastleDefenseTheme
 import com.example.navigation.NavigationManager
+import com.example.towerdefense.core.sound.SoundController
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
+    @Inject
+    lateinit var soundController: SoundController
 
     @Inject
     lateinit var appNavHost: AppNavHost
@@ -23,16 +26,38 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
+            if (!soundController.isRun) {
+                soundController.createMediaPlayer()
+                soundController.playMainTheme()
+            }
+
             CastleDefenseTheme {
 
                 appNavHost.CreateNavHost()
 
                 navigationManager.commands.collectAsState().value.also { command ->
                     if (command.destination.isNotEmpty()) {
-                        appNavHost.getNavController().navigate(command.destination)
+                        appNavHost.getNavController().navigate(command.destination){
+                            popUpTo(command.destination)
+                            launchSingleTop = true
+                        }
                     }
                 }
             }
+        }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        if (!isChangingConfigurations) {
+            soundController.soundMuteOnStop()
+        }
+    }
+
+    override fun onRestart() {
+        super.onRestart()
+        if (soundController.isRun) {
+            soundController.soundMuteOnRestart()
         }
     }
 }

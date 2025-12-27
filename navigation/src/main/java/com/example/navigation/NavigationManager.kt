@@ -6,7 +6,7 @@ import javax.inject.Singleton
 
 @Singleton
 class NavigationManager @Inject constructor(
-    private val navDirection: NavDirection
+    navDirection: NavDirection
 ) {
 
     var commands = MutableStateFlow(navDirection.default)

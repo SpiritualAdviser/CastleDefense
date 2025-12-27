@@ -12,6 +12,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.home_screen.mainMenu.MainMenu
 import com.example.navigation.NavDirection
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -36,28 +37,22 @@ class AppNavHost @Inject constructor(
         NavHost(navController = _navController,
             startDestination = navDirection.homeScreen.destination,
             enterTransition = { EnterTransition.None },
-            exitTransition = { ExitTransition.None }) {
+            exitTransition = { ExitTransition.None })
 
-            composable(navDirection.homeScreen.destination) { }
-//            composable(
-//                Routes.LevelGame.route,
-////                enterTransition = {
-////                    scaleIn(
-////                        animationSpec = tween(300, easing = LinearEasing),
-////                    )
-////                },
-//                exitTransition = {
-//                    scaleOut(
-//                        animationSpec = tween(300, easing = LinearEasing),
-//                    )
-//                }
-//            ) { }
-//            composable(Routes.Players.route) { }
-//            composable(Routes.PlayersRecords.route) { }
-//            composable(Routes.Info.route) {}
-//        }
+        {
+            composable(navDirection.homeScreen.destination) { MainMenu() }
+            composable(navDirection.startGame.destination,
+                exitTransition = {
+                    scaleOut(
+                        animationSpec = tween(300, easing = LinearEasing)
+                    )
+                }) { }
+            composable(navDirection.players.destination) { }
+            composable(navDirection.playersRecords.destination) { }
+            composable(navDirection.info.destination) {}
         }
     }
+
     fun getNavController(): NavController {
         return _navController
     }

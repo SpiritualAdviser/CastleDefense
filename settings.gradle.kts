@@ -22,3 +22,6 @@ dependencyResolutionManagement {
 rootProject.name = "Castle defense"
 include(":app")
 include(":navigation")
+include(":features")
+include(":features:home_screen")
+include(":core")
