@@ -7,7 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.collectAsState
 import com.example.castledefense.ui.theme.CastleDefenseTheme
 import com.example.navigation.NavigationManager
-import com.example.towerdefense.core.sound.SoundController
+import com.example.core.sound.SoundController
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 

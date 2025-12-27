@@ -16,8 +16,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.hilt.navigation.compose.hiltViewModel
-import com.example.towerdefense.R
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import com.example.levels_game.R
 import com.example.levels_game.models.LevelModel
 
 @Composable

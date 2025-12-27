@@ -1,4 +1,4 @@
-package com.example.towerdefense.core.sound
+package com.example.core.sound
 
 import android.content.Context
 import android.media.MediaPlayer

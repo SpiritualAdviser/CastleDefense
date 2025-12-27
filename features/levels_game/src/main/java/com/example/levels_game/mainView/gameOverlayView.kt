@@ -28,13 +28,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
-import androidx.hilt.navigation.compose.hiltViewModel
-import com.example.towerdefense.R
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.persons.Archer
+import com.example.levels_game.R
 import com.example.levels_game.models.LevelModel
 import com.example.levels_game.supportView.BuildArea
 import com.example.levels_game.supportView.Castle
-import com.example.towerdefense.objects.Actor
-import com.example.towerdefense.objects.persons.Archer
 
 @Composable
 fun GameOverlay() {

@@ -16,9 +16,9 @@ import androidx.compose.ui.draw.paint
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import com.example.towerdefense.R
+import com.example.core.gameConfig.GameConfig
+import com.example.levels_game.R
 import com.example.levels_game.models.LevelModel
-import com.example.towerdefense.config.GameConfig
 
 @Composable
 fun LevelNaviBar(levelModel: LevelModel) {

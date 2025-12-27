@@ -2,9 +2,9 @@ package com.example.levels_game.logic
 
 import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.positionOnScreen
-import com.example.towerdefense.helper.ObjectBuilder
-import com.example.towerdefense.helper.ScreenSize
-import com.example.towerdefense.objects.Actor
+import com.example.game_engine.helper.ObjectBuilder
+import com.example.game_engine.helper.ScreenSize
+import com.example.game_engine.objects.Actor
 import javax.inject.Inject
 
 class Decorations @Inject constructor(

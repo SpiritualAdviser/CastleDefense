@@ -1,7 +1,7 @@
 package com.example.levels_game.logic
 
 import androidx.compose.runtime.snapshots.SnapshotStateList
-import com.example.towerdefense.objects.Actor
+import com.example.game_engine.objects.Actor
 import javax.inject.Inject
 
 class GameOver @Inject constructor() {

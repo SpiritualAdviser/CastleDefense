@@ -1,12 +1,12 @@
 package com.example.levels_game.logic
 
-import com.example.towerdefense.core.sound.SoundController
-import com.example.towerdefense.core.state.State
-import com.example.towerdefense.objects.BaseObject
-import com.example.towerdefense.objects.Actor
-import com.example.towerdefense.objects.support.Position
-import com.example.towerdefense.objects.support.ShootDirection
-import com.example.towerdefense.objects.support.StringDirection
+import com.example.game_engine.core.state.State
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.BaseObject
+import com.example.game_engine.objects.support.Position
+import com.example.game_engine.objects.support.ShootDirection
+import com.example.game_engine.objects.support.StringDirection
+import com.example.core.sound.SoundController
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

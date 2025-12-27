@@ -18,8 +18,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
+import com.example.game_engine.objects.Actor
 import com.example.levels_game.models.LevelModel
-import com.example.towerdefense.objects.Actor
 
 @Composable
 fun Item(

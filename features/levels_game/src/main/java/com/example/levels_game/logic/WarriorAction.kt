@@ -1,11 +1,10 @@
 package com.example.levels_game.logic
 
 import androidx.compose.runtime.snapshots.SnapshotStateList
-import com.example.levels_game.logic.AnimationLevel
-import com.example.towerdefense.core.sound.SoundController
-import com.example.towerdefense.core.travelPath.TravelController
-import com.example.towerdefense.objects.BaseObject
-import com.example.towerdefense.objects.Actor
+import com.example.core.sound.SoundController
+import com.example.game_engine.core.travelPath.TravelController
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.BaseObject
 import javax.inject.Inject
 
 class WarriorAction @Inject constructor(

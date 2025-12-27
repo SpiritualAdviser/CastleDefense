@@ -4,13 +4,13 @@ import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.layout.positionOnScreen
 import androidx.compose.ui.unit.dp
-import com.example.towerdefense.helper.ScreenSize
-import com.example.towerdefense.objects.Actor
-import com.example.towerdefense.objects.builders.Bridge
-import com.example.towerdefense.objects.builders.Castle
-import com.example.towerdefense.objects.support.Field
-import com.example.towerdefense.objects.support.Position
-import com.example.towerdefense.objects.support.Step
+import com.example.game_engine.helper.ScreenSize
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.builders.Bridge
+import com.example.game_engine.objects.builders.Castle
+import com.example.game_engine.objects.support.Field
+import com.example.game_engine.objects.support.Position
+import com.example.game_engine.objects.support.Step
 import javax.inject.Inject
 
 class Slots @Inject constructor(

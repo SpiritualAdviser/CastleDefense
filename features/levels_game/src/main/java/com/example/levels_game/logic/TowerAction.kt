@@ -1,12 +1,11 @@
 package com.example.levels_game.logic
 
-import com.example.levels_game.logic.AnimationLevel
-import com.example.towerdefense.R
-import com.example.towerdefense.config.GameConfig
-import com.example.towerdefense.core.sound.SoundController
-import com.example.towerdefense.objects.Actor
-import com.example.towerdefense.objects.builders.Castle
-import com.example.towerdefense.objects.builders.Tower
+import com.example.core.gameConfig.GameConfig
+import com.example.core.sound.SoundController
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.builders.Castle
+import com.example.game_engine.objects.builders.Tower
+import com.example.levels_game.R
 import javax.inject.Inject
 
 class TowerAction @Inject constructor(

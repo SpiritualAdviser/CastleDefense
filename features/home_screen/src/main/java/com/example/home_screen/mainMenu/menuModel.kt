@@ -4,7 +4,7 @@ import androidx.lifecycle.ViewModel
 import com.example.core.gameConfig.GameConfig
 import com.example.navigation.NavDirection
 import com.example.navigation.NavigationManager
-import com.example.towerdefense.core.sound.SoundController
+import com.example.core.sound.SoundController
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 

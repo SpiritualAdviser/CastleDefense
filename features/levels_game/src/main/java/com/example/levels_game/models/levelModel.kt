@@ -11,6 +11,7 @@ import androidx.compose.ui.layout.positionOnScreen
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.core.gameConfig.GameConfig
 import com.example.levels_game.logic.ArcherAction
 import com.example.levels_game.logic.Decorations
 import com.example.levels_game.logic.GameOver
@@ -20,26 +21,22 @@ import com.example.levels_game.logic.Slots
 import com.example.levels_game.logic.TntAction
 import com.example.levels_game.logic.TowerAction
 import com.example.levels_game.logic.WarriorAction
-import com.example.towerdefense.config.GameConfig
-import com.example.towerdefense.core.animation.SpriteAnimation
-import com.example.towerdefense.core.sound.SoundController
-import com.example.towerdefense.core.state.State
-import com.example.towerdefense.core.travelPath.TravelController
-import com.example.towerdefense.helper.ObjectBuilder
-import com.example.towerdefense.helper.ScreenSize
-import com.example.towerdefense.navigation.AppNavigation
-import com.example.towerdefense.navigation.Routes
-import com.example.towerdefense.objects.BaseObject
-import com.example.towerdefense.objects.Actor
-import com.example.towerdefense.objects.builders.Bridge
-import com.example.towerdefense.objects.builders.Castle
-import com.example.towerdefense.objects.builders.Tower
-import com.example.towerdefense.objects.decor.Tree
-import com.example.towerdefense.objects.persons.Archer
-import com.example.towerdefense.objects.persons.Warrior
-import com.example.towerdefense.objects.support.Field
-import com.example.towerdefense.objects.support.LevelOption
-import com.example.towerdefense.roomData.RoomDataRepository
+import com.example.core.sound.SoundController
+import com.example.game_engine.core.animation.SpriteAnimation
+import com.example.game_engine.core.state.State
+import com.example.game_engine.core.travelPath.TravelController
+import com.example.game_engine.helper.ObjectBuilder
+import com.example.game_engine.helper.ScreenSize
+import com.example.game_engine.objects.Actor
+import com.example.game_engine.objects.BaseObject
+import com.example.game_engine.objects.builders.Bridge
+import com.example.game_engine.objects.builders.Castle
+import com.example.game_engine.objects.builders.Tower
+import com.example.game_engine.objects.decor.Tree
+import com.example.game_engine.objects.persons.Archer
+import com.example.game_engine.objects.persons.Warrior
+import com.example.game_engine.objects.support.Field
+import com.example.game_engine.objects.support.LevelOption
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel
@@ -51,7 +48,7 @@ import javax.inject.Inject
 @HiltViewModel
 class LevelModel @Inject constructor(
     private val soundController: SoundController,
-    private val roomDataRepository: RoomDataRepository,
+//    private val roomDataRepository: RoomDataRepository,
     val screenSize: ScreenSize,
     private val objectBuilder: ObjectBuilder,
     private val travelController: TravelController,
@@ -64,7 +61,6 @@ class LevelModel @Inject constructor(
     private val state: State,
     private val gameOver: GameOver,
     private val levelLogic: LevelLogic,
-    private val navigation: AppNavigation,
     spriteAnimation: SpriteAnimation,
     val tower: Tower,
     private val slots: Slots
@@ -122,15 +118,15 @@ class LevelModel @Inject constructor(
     }
 
     private fun setPlayerOnLevel() {
-        val playerData = roomDataRepository.getActivePlayer()
-        score.intValue = if (playerData.achievements < 50) 50 else playerData.achievements
-        playerName.value = playerData.playerName
+//        val playerData = roomDataRepository.getActivePlayer()
+//        score.intValue = if (playerData.achievements < 50) 50 else playerData.achievements
+//        playerName.value = playerData.playerName
     }
 
     private fun savePlayerOnOutLevel() {
-        viewModelScope.launch(Dispatchers.IO) {
-            roomDataRepository.updateScore(score.intValue)
-        }
+//        viewModelScope.launch(Dispatchers.IO) {
+//            roomDataRepository.updateScore(score.intValue)
+//        }
     }
 
     private fun prepareLogicCore() {
@@ -344,10 +340,10 @@ class LevelModel @Inject constructor(
         savePlayerOnOutLevel()
         gameOver()
         viewModelScope.cancel()
-        navigation.getNavController().navigate(Routes.HomeScreen.route) {
-            popUpTo(Routes.HomeScreen.route)
-            launchSingleTop = true
-        }
+//        navigation.getNavController().navigate(Routes.HomeScreen.route) {
+//            popUpTo(Routes.HomeScreen.route)
+//            launchSingleTop = true
+//        }
         soundController.playMainTheme()
     }
 
