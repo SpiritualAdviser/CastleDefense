@@ -43,7 +43,7 @@ fun PlayerBackground() {
     Image(
         modifier = Modifier
             .fillMaxWidth()
-            .height(40.dp),
+            .height(53.dp),
         painter = painterResource(R.drawable.playersbanner),
         contentDescription = "main bg",
         contentScale = ContentScale.FillBounds
