@@ -10,3 +10,9 @@ plugins {
     id("com.google.dagger.hilt.android") version "2.55" apply false
     alias(libs.plugins.android.library) apply false
 }
+
+buildscript {
+    dependencies {
+        classpath(libs.secrets.gradle.plugin)
+    }
+}
