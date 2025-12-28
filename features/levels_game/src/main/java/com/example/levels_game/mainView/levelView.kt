@@ -2,7 +2,7 @@ package com.example.levels_game.mainView
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.Composable
-import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.example.levels_game.models.LevelModel
 import com.example.levels_game.supportView.GameInfo
 import com.example.levels_game.supportView.LevelNaviBar

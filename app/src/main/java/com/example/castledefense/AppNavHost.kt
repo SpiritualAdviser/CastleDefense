@@ -14,6 +14,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.home_screen.mainMenu.MainMenu
 import com.example.infogame.Info
+import com.example.levels_game.mainView.LevelGame
 import com.example.navigation.NavDirection
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -47,7 +48,7 @@ class AppNavHost @Inject constructor(
                     scaleOut(
                         animationSpec = tween(300, easing = LinearEasing)
                     )
-                }) { }
+                }) { LevelGame()}
             composable(navDirection.players.destination) { }
             composable(navDirection.playersRecords.destination) { }
             composable(navDirection.info.destination) {Info("https://spiritualadviser.github.io/Standcorexam/")}
