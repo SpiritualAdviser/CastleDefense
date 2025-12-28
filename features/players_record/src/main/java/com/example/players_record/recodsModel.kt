@@ -44,4 +44,8 @@ class RecordsModel @Inject constructor(
     private fun getAllPlayersFromServer() {
         allPlayers = serverRepository.getPlayers().toMutableStateList()
     }
+
+    fun updatePlayers() {
+        serverRepository.getData()
+    }
 }

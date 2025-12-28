@@ -17,11 +17,14 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.paint
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.colorResource
@@ -30,6 +33,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.launch
 
 @Composable
 fun Records(recordsModel: RecordsModel = hiltViewModel()) {
@@ -44,6 +49,8 @@ fun Records(recordsModel: RecordsModel = hiltViewModel()) {
         verticalArrangement = Arrangement.Center
     ) {
         PlayersList(recordsModel)
+        Spacer(Modifier.size(15.dp))
+        UpdatePlayerButton()
     }
     RecordsNaviBar(recordsModel)
 }
@@ -68,7 +75,7 @@ fun PlayersList(recordsModel: RecordsModel) {
     LazyColumn(
         Modifier
             .fillMaxWidth(0.50f)
-            .fillMaxHeight(0.9f)
+            .fillMaxHeight(0.7f)
             .clip(RoundedCornerShape(5.dp))
             .background(colorResource(R.color.playersBgBlock))
             .border(1.dp, Color.Black, shape = RoundedCornerShape(5.dp))
@@ -79,6 +86,30 @@ fun PlayersList(recordsModel: RecordsModel) {
         items(items = recordsModel.getAllPlayers()) {
             RecordCard(it, recordsModel)
         }
+    }
+}
+
+@Composable
+fun UpdatePlayerButton(
+    recordsModel: RecordsModel = hiltViewModel(),
+) {
+    IconButton(
+        onClick = {
+            recordsModel.updatePlayers()
+        },
+        modifier = Modifier
+            .size(140.dp, 25.dp)
+            .paint(
+                painter = painterResource(R.drawable.yellow),
+                contentScale = ContentScale.FillBounds
+            )
+    ) {
+        Text(
+            modifier = Modifier.offset(y = (-3).dp),
+            fontSize = 18.sp,
+            fontWeight = FontWeight.Bold,
+            text = "Update Player",
+        )
     }
 }
 

@@ -5,6 +5,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.collectAsState
+import com.example.core.internet.ServerRepository
+import com.example.core.roomData.RoomDataRepository
 import com.example.players.theme.CastleDefenseTheme
 import com.example.navigation.NavigationManager
 import com.example.core.sound.SoundController
@@ -31,6 +33,12 @@ class MainActivity : ComponentActivity() {
     @Inject
     lateinit var screenSize: ScreenSize
 
+    @Inject
+    lateinit var roomDataRepository: RoomDataRepository
+
+    @Inject
+    lateinit var serverRepository: ServerRepository
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -38,6 +46,8 @@ class MainActivity : ComponentActivity() {
             screenSize.GetScreenSize()
 
             spriteAnimation.setAnimationOnGame()
+            serverRepository.getData()
+            roomDataRepository.startRoomData(true)
 
             if (!soundController.isRun) {
                 soundController.createMediaPlayer()

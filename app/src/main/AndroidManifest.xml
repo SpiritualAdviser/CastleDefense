@@ -17,8 +17,10 @@
         android:theme="@style/Theme.CastleDefense"
         tools:targetApi="31">
         <activity
+
             android:name=".MainActivity"
             android:exported="true"
+            android:screenOrientation="landscape"
             android:label="@string/app_name"
             android:theme="@style/Theme.CastleDefense">
             <intent-filter>
