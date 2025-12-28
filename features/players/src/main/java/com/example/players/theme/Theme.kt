@@ -1,4 +1,4 @@
-package com.example.castledefense.ui.theme
+package com.example.players.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

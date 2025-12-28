@@ -10,7 +10,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
-import com.example.castledefense.ui.theme.water
+import com.example.players.theme.water
 
 @Composable
 fun WaterBackground() {

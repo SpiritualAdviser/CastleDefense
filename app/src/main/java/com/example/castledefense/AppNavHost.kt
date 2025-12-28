@@ -17,6 +17,7 @@ import com.example.infogame.Info
 import com.example.levels_game.mainView.LevelGame
 import com.example.navigation.NavDirection
 import com.example.players.PlayersScreen
+import com.example.players_record.Records
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -51,7 +52,7 @@ class AppNavHost @Inject constructor(
                     )
                 }) { LevelGame()}
             composable(navDirection.players.destination) { PlayersScreen()}
-            composable(navDirection.playersRecords.destination) { }
+            composable(navDirection.playersRecords.destination) {Records() }
             composable(navDirection.info.destination) {Info("https://spiritualadviser.github.io/Standcorexam/")}
         }
     }

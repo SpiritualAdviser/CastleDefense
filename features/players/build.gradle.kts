@@ -44,7 +44,6 @@ android {
 dependencies {
     implementation(project(":core"))
     implementation(project(":navigation"))
-    implementation(project(":navigation"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

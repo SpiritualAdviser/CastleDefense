@@ -5,7 +5,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.collectAsState
-import com.example.castledefense.ui.theme.CastleDefenseTheme
+import com.example.players.theme.CastleDefenseTheme
 import com.example.navigation.NavigationManager
 import com.example.core.sound.SoundController
 import com.example.game_engine.core.animation.SpriteAnimation

@@ -1,4 +1,4 @@
-package com.example.castledefense.ui.theme
+package com.example.players.theme
 
 //@Module
 //@InstallIn(SingletonComponent::class)

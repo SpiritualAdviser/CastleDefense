@@ -73,6 +73,7 @@ dependencies {
     implementation(project(":game_engine"))
     implementation(project(":features:levels_game"))
     implementation(project(":features:players"))
+    implementation(project(":features:players_record"))
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
