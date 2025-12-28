@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Castle defense</string>
+    <string name="house_red">house red</string>
+    <string name="warrior">warrior</string>
+    <string name="archer">archer</string>
+    <string name="castle">Castle</string>
+    <string name="tower">tower</string>
+    <string name="enemy">enemy</string>
+    <string name="ready">enemy</string>
+</resources>

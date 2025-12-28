@@ -16,6 +16,7 @@
             <option value="$PROJECT_DIR$/features/home_screen" />
             <option value="$PROJECT_DIR$/features/info_game" />
             <option value="$PROJECT_DIR$/features/levels_game" />
+            <option value="$PROJECT_DIR$/features/players" />
             <option value="$PROJECT_DIR$/game_engine" />
             <option value="$PROJECT_DIR$/navigation" />
           </set>

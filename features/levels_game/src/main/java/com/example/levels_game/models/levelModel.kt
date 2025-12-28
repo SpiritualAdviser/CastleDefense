@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.core.gameConfig.GameConfig
+import com.example.core.roomData.RoomDataRepository
 import com.example.levels_game.logic.ArcherAction
 import com.example.levels_game.logic.Decorations
 import com.example.levels_game.logic.GameOver
@@ -50,7 +51,7 @@ import javax.inject.Inject
 @HiltViewModel
 class LevelModel @Inject constructor(
     private val soundController: SoundController,
-//    private val roomDataRepository: RoomDataRepository,
+    private val roomDataRepository: RoomDataRepository,
     private val navigationManager: NavigationManager,
     private val navDirection: NavDirection,
     val screenSize: ScreenSize,
@@ -122,15 +123,15 @@ class LevelModel @Inject constructor(
     }
 
     private fun setPlayerOnLevel() {
-//        val playerData = roomDataRepository.getActivePlayer()
-//        score.intValue = if (playerData.achievements < 50) 50 else playerData.achievements
-//        playerName.value = playerData.playerName
+        val playerData = roomDataRepository.getActivePlayer()
+        score.intValue = if (playerData.achievements < 50) 50 else playerData.achievements
+        playerName.value = playerData.playerName
     }
 
     private fun savePlayerOnOutLevel() {
-//        viewModelScope.launch(Dispatchers.IO) {
-//            roomDataRepository.updateScore(score.intValue)
-//        }
+        viewModelScope.launch(Dispatchers.IO) {
+            roomDataRepository.updateScore(score.intValue)
+        }
     }
 
     private fun prepareLogicCore() {
