@@ -14,7 +14,7 @@ object GameConfig {
     const val MAX_BARRIER = 5
     const val MAX_ENEMY_ON_TARGET = 1
 
-    var SOUND_MUTED by mutableStateOf(true)
+    var SOUND_MUTED by mutableStateOf(false)
 
     var showAnimateOnStartGame = mutableStateOf(false)
 

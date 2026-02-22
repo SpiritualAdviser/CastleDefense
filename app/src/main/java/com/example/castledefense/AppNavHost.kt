@@ -24,7 +24,7 @@ import javax.inject.Singleton
 @Singleton
 class AppNavHost @Inject constructor(
 
-    val navDirection: NavDirection
+    private val navDirection: NavDirection
 ) {
 
     init {

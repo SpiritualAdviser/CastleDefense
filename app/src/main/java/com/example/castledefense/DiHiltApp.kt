@@ -9,7 +9,6 @@ import javax.inject.Inject
 @HiltAndroidApp
 class DiHiltApp : Application() {
 
-
     override fun onCreate() {
         val currentLocale = Locale.current.language
         super.onCreate()
