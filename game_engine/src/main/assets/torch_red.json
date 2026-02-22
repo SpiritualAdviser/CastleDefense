@@ -1,0 +1,626 @@
+{ "frames": [
+   {
+    "filename": "Torch_Red 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 1.aseprite",
+    "frame": { "x": 163, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 2.aseprite",
+    "frame": { "x": 326, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 3.aseprite",
+    "frame": { "x": 489, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 4.aseprite",
+    "frame": { "x": 652, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 5.aseprite",
+    "frame": { "x": 815, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 6.aseprite",
+    "frame": { "x": 978, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 7.aseprite",
+    "frame": { "x": 1141, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 8.aseprite",
+    "frame": { "x": 0, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 9.aseprite",
+    "frame": { "x": 163, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 10.aseprite",
+    "frame": { "x": 326, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 11.aseprite",
+    "frame": { "x": 489, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 12.aseprite",
+    "frame": { "x": 652, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 13.aseprite",
+    "frame": { "x": 815, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 14.aseprite",
+    "frame": { "x": 978, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 15.aseprite",
+    "frame": { "x": 1141, "y": 145, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 16.aseprite",
+    "frame": { "x": 0, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 17.aseprite",
+    "frame": { "x": 163, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 18.aseprite",
+    "frame": { "x": 326, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 19.aseprite",
+    "frame": { "x": 489, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 20.aseprite",
+    "frame": { "x": 652, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 21.aseprite",
+    "frame": { "x": 815, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 22.aseprite",
+    "frame": { "x": 978, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 23.aseprite",
+    "frame": { "x": 1141, "y": 290, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 24.aseprite",
+    "frame": { "x": 0, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 25.aseprite",
+    "frame": { "x": 163, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 26.aseprite",
+    "frame": { "x": 326, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 27.aseprite",
+    "frame": { "x": 489, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 28.aseprite",
+    "frame": { "x": 652, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 29.aseprite",
+    "frame": { "x": 163, "y": 0, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 30.aseprite",
+    "frame": { "x": 815, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 31.aseprite",
+    "frame": { "x": 978, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 32.aseprite",
+    "frame": { "x": 1141, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 33.aseprite",
+    "frame": { "x": 0, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 34.aseprite",
+    "frame": { "x": 163, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 35.aseprite",
+    "frame": { "x": 326, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 36.aseprite",
+    "frame": { "x": 815, "y": 435, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 37.aseprite",
+    "frame": { "x": 489, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 38.aseprite",
+    "frame": { "x": 652, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 39.aseprite",
+    "frame": { "x": 815, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 40.aseprite",
+    "frame": { "x": 978, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 41.aseprite",
+    "frame": { "x": 1141, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 42.aseprite",
+    "frame": { "x": 0, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 43.aseprite",
+    "frame": { "x": 489, "y": 580, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 44.aseprite",
+    "frame": { "x": 163, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 45.aseprite",
+    "frame": { "x": 326, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 46.aseprite",
+    "frame": { "x": 489, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 47.aseprite",
+    "frame": { "x": 652, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 48.aseprite",
+    "frame": { "x": 815, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 49.aseprite",
+    "frame": { "x": 978, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 50.aseprite",
+    "frame": { "x": 163, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 51.aseprite",
+    "frame": { "x": 1141, "y": 725, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 52.aseprite",
+    "frame": { "x": 0, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 53.aseprite",
+    "frame": { "x": 163, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 54.aseprite",
+    "frame": { "x": 326, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 55.aseprite",
+    "frame": { "x": 489, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 56.aseprite",
+    "frame": { "x": 652, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 57.aseprite",
+    "frame": { "x": 815, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 500
+   },
+   {
+    "filename": "Torch_Red 58.aseprite",
+    "frame": { "x": 978, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 59.aseprite",
+    "frame": { "x": 1141, "y": 870, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 60.aseprite",
+    "frame": { "x": 0, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 61.aseprite",
+    "frame": { "x": 163, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 62.aseprite",
+    "frame": { "x": 326, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 63.aseprite",
+    "frame": { "x": 489, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 64.aseprite",
+    "frame": { "x": 652, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   },
+   {
+    "filename": "Torch_Red 65.aseprite",
+    "frame": { "x": 815, "y": 1015, "w": 163, "h": 145 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 163, "h": 145 },
+    "sourceSize": { "w": 163, "h": 145 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.13-x64",
+  "image": "torch_red.png",
+  "format": "RGBA8888",
+  "size": { "w": 1304, "h": 1160 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Original", "from": 0, "to": 3, "direction": "forward", "color": "#f3ce52ff" },
+   { "name": "Idle", "from": 4, "to": 10, "direction": "forward", "color": "#57b9f2ff" },
+   { "name": "Run_Left", "from": 11, "to": 16, "direction": "forward", "color": "#57b9f2ff" },
+   { "name": "Run_Right", "from": 17, "to": 22, "direction": "forward", "color": "#57b9f2ff" },
+   { "name": "Attack_Right", "from": 23, "to": 29, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "Attack_Down", "from": 30, "to": 36, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "Attack_Up", "from": 37, "to": 43, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "Attack_Left", "from": 44, "to": 50, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "Dead", "from": 51, "to": 59, "direction": "forward", "color": "#000000ff" },
+   { "name": "Buried", "from": 60, "to": 65, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Shadow", "opacity": 255, "blendMode": "normal" },
+   { "name": "Hand", "opacity": 255, "blendMode": "normal" },
+   { "name": "Body", "opacity": 255, "blendMode": "normal" },
+   { "name": "Torch", "opacity": 255, "blendMode": "normal" },
+   { "name": "Fire", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

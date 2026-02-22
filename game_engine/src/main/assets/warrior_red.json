@@ -1,0 +1,780 @@
+{ "frames": [
+   {
+    "filename": "Warrior_Red 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 1.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 2.aseprite",
+    "frame": { "x": 180, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 3.aseprite",
+    "frame": { "x": 360, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 4.aseprite",
+    "frame": { "x": 540, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 5.aseprite",
+    "frame": { "x": 720, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 6.aseprite",
+    "frame": { "x": 900, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 7.aseprite",
+    "frame": { "x": 1080, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 8.aseprite",
+    "frame": { "x": 1260, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 9.aseprite",
+    "frame": { "x": 1440, "y": 0, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 10.aseprite",
+    "frame": { "x": 0, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 11.aseprite",
+    "frame": { "x": 180, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 12.aseprite",
+    "frame": { "x": 360, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 13.aseprite",
+    "frame": { "x": 540, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 14.aseprite",
+    "frame": { "x": 720, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 15.aseprite",
+    "frame": { "x": 900, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 16.aseprite",
+    "frame": { "x": 1080, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 17.aseprite",
+    "frame": { "x": 1260, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 18.aseprite",
+    "frame": { "x": 1440, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 19.aseprite",
+    "frame": { "x": 0, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 20.aseprite",
+    "frame": { "x": 180, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 21.aseprite",
+    "frame": { "x": 180, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 22.aseprite",
+    "frame": { "x": 360, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 23.aseprite",
+    "frame": { "x": 540, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 24.aseprite",
+    "frame": { "x": 720, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 25.aseprite",
+    "frame": { "x": 900, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 26.aseprite",
+    "frame": { "x": 1080, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 27.aseprite",
+    "frame": { "x": 1080, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 28.aseprite",
+    "frame": { "x": 1260, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 29.aseprite",
+    "frame": { "x": 1440, "y": 310, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 30.aseprite",
+    "frame": { "x": 0, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 31.aseprite",
+    "frame": { "x": 1440, "y": 155, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 32.aseprite",
+    "frame": { "x": 180, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 33.aseprite",
+    "frame": { "x": 360, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 34.aseprite",
+    "frame": { "x": 360, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 35.aseprite",
+    "frame": { "x": 540, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 36.aseprite",
+    "frame": { "x": 720, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 37.aseprite",
+    "frame": { "x": 900, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 38.aseprite",
+    "frame": { "x": 1080, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 39.aseprite",
+    "frame": { "x": 1260, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 40.aseprite",
+    "frame": { "x": 1260, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 41.aseprite",
+    "frame": { "x": 1440, "y": 465, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 42.aseprite",
+    "frame": { "x": 0, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 43.aseprite",
+    "frame": { "x": 180, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 44.aseprite",
+    "frame": { "x": 360, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 45.aseprite",
+    "frame": { "x": 540, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 46.aseprite",
+    "frame": { "x": 720, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 47.aseprite",
+    "frame": { "x": 720, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 48.aseprite",
+    "frame": { "x": 900, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 49.aseprite",
+    "frame": { "x": 1080, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 50.aseprite",
+    "frame": { "x": 1260, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 51.aseprite",
+    "frame": { "x": 1440, "y": 620, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 52.aseprite",
+    "frame": { "x": 0, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 53.aseprite",
+    "frame": { "x": 0, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 54.aseprite",
+    "frame": { "x": 180, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 55.aseprite",
+    "frame": { "x": 360, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 56.aseprite",
+    "frame": { "x": 540, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 57.aseprite",
+    "frame": { "x": 720, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 58.aseprite",
+    "frame": { "x": 900, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 59.aseprite",
+    "frame": { "x": 900, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 60.aseprite",
+    "frame": { "x": 1080, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 61.aseprite",
+    "frame": { "x": 1260, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 62.aseprite",
+    "frame": { "x": 1440, "y": 775, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 63.aseprite",
+    "frame": { "x": 0, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 64.aseprite",
+    "frame": { "x": 180, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 65.aseprite",
+    "frame": { "x": 180, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 66.aseprite",
+    "frame": { "x": 360, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 67.aseprite",
+    "frame": { "x": 540, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 68.aseprite",
+    "frame": { "x": 720, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 69.aseprite",
+    "frame": { "x": 900, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 70.aseprite",
+    "frame": { "x": 1080, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 71.aseprite",
+    "frame": { "x": 1260, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 72.aseprite",
+    "frame": { "x": 1440, "y": 930, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 73.aseprite",
+    "frame": { "x": 0, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 74.aseprite",
+    "frame": { "x": 180, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 75.aseprite",
+    "frame": { "x": 360, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 500
+   },
+   {
+    "filename": "Warrior_Red 76.aseprite",
+    "frame": { "x": 540, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 77.aseprite",
+    "frame": { "x": 720, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 78.aseprite",
+    "frame": { "x": 900, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 79.aseprite",
+    "frame": { "x": 1080, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 80.aseprite",
+    "frame": { "x": 1260, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   },
+   {
+    "filename": "Warrior_Red 81.aseprite",
+    "frame": { "x": 1440, "y": 1085, "w": 180, "h": 155 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 180, "h": 155 },
+    "sourceSize": { "w": 180, "h": 155 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.13-x64",
+  "image": "warrior_red.png",
+  "format": "RGBA8888",
+  "size": { "w": 1620, "h": 1240 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Original", "from": 0, "to": 0, "direction": "forward", "color": "#f3ce52ff" },
+   { "name": "Idle", "from": 1, "to": 6, "direction": "forward", "color": "#57b9f2ff" },
+   { "name": "Run_Left", "from": 7, "to": 12, "direction": "forward", "color": "#6acd5bff" },
+   { "name": "Run_Right", "from": 13, "to": 18, "direction": "forward", "color": "#000000ff" },
+   { "name": "Attack_Right", "from": 19, "to": 31, "direction": "forward", "color": "#000000ff" },
+   { "name": "OneR", "from": 19, "to": 24, "direction": "forward", "color": "#000000ff" },
+   { "name": "TwoR", "from": 25, "to": 31, "direction": "forward", "color": "#000000ff" },
+   { "name": "Attack_Left", "from": 32, "to": 44, "direction": "forward", "color": "#000000ff" },
+   { "name": "OneL", "from": 32, "to": 37, "direction": "forward", "color": "#000000ff" },
+   { "name": "TwoL", "from": 38, "to": 44, "direction": "forward", "color": "#000000ff" },
+   { "name": "Attack_Down", "from": 45, "to": 56, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "OneD", "from": 45, "to": 50, "direction": "forward", "color": "#f7a547ff" },
+   { "name": "TwoD", "from": 51, "to": 56, "direction": "forward", "color": "#f7a547ff" },
+   { "name": "Attack_Up", "from": 57, "to": 68, "direction": "forward", "color": "#fe5b59ff" },
+   { "name": "OneU", "from": 57, "to": 62, "direction": "forward", "color": "#f7a547ff" },
+   { "name": "TwoU", "from": 63, "to": 68, "direction": "forward", "color": "#f7a547ff" },
+   { "name": "Dead", "from": 69, "to": 75, "direction": "forward", "color": "#000000ff" },
+   { "name": "Buried", "from": 76, "to": 81, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Shadow", "opacity": 255, "blendMode": "normal" },
+   { "name": "Sword Back", "opacity": 255, "blendMode": "normal" },
+   { "name": "Shield Back", "opacity": 255, "blendMode": "normal" },
+   { "name": "Body", "opacity": 255, "blendMode": "normal" },
+   { "name": "Head", "opacity": 255, "blendMode": "normal" },
+   { "name": "Sword", "opacity": 255, "blendMode": "normal" },
+   { "name": "Shield", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

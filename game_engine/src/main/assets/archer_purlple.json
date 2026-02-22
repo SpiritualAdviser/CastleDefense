@@ -1,0 +1,1044 @@
+{ "frames": [
+   {
+    "filename": "Archer_Purlple 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 1.aseprite",
+    "frame": { "x": 106, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 2.aseprite",
+    "frame": { "x": 212, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 3.aseprite",
+    "frame": { "x": 212, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 4.aseprite",
+    "frame": { "x": 318, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 5.aseprite",
+    "frame": { "x": 424, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 6.aseprite",
+    "frame": { "x": 530, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 7.aseprite",
+    "frame": { "x": 636, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 8.aseprite",
+    "frame": { "x": 742, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 9.aseprite",
+    "frame": { "x": 848, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 10.aseprite",
+    "frame": { "x": 954, "y": 0, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 11.aseprite",
+    "frame": { "x": 0, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 12.aseprite",
+    "frame": { "x": 106, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 13.aseprite",
+    "frame": { "x": 212, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 14.aseprite",
+    "frame": { "x": 318, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 15.aseprite",
+    "frame": { "x": 424, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 16.aseprite",
+    "frame": { "x": 530, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 17.aseprite",
+    "frame": { "x": 636, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 18.aseprite",
+    "frame": { "x": 742, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 19.aseprite",
+    "frame": { "x": 636, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 20.aseprite",
+    "frame": { "x": 848, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 21.aseprite",
+    "frame": { "x": 636, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 22.aseprite",
+    "frame": { "x": 636, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 23.aseprite",
+    "frame": { "x": 954, "y": 129, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 24.aseprite",
+    "frame": { "x": 0, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 25.aseprite",
+    "frame": { "x": 106, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 26.aseprite",
+    "frame": { "x": 212, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 27.aseprite",
+    "frame": { "x": 318, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 28.aseprite",
+    "frame": { "x": 424, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 29.aseprite",
+    "frame": { "x": 530, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 30.aseprite",
+    "frame": { "x": 636, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 31.aseprite",
+    "frame": { "x": 530, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 32.aseprite",
+    "frame": { "x": 742, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 33.aseprite",
+    "frame": { "x": 530, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 34.aseprite",
+    "frame": { "x": 848, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 35.aseprite",
+    "frame": { "x": 954, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 36.aseprite",
+    "frame": { "x": 0, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 37.aseprite",
+    "frame": { "x": 106, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 38.aseprite",
+    "frame": { "x": 212, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 39.aseprite",
+    "frame": { "x": 318, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 40.aseprite",
+    "frame": { "x": 424, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 41.aseprite",
+    "frame": { "x": 318, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 42.aseprite",
+    "frame": { "x": 530, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 43.aseprite",
+    "frame": { "x": 318, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 44.aseprite",
+    "frame": { "x": 636, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 45.aseprite",
+    "frame": { "x": 106, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 46.aseprite",
+    "frame": { "x": 212, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 47.aseprite",
+    "frame": { "x": 742, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 48.aseprite",
+    "frame": { "x": 848, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 49.aseprite",
+    "frame": { "x": 954, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 50.aseprite",
+    "frame": { "x": 0, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 51.aseprite",
+    "frame": { "x": 954, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 52.aseprite",
+    "frame": { "x": 106, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 53.aseprite",
+    "frame": { "x": 954, "y": 387, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 54.aseprite",
+    "frame": { "x": 212, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 55.aseprite",
+    "frame": { "x": 318, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 56.aseprite",
+    "frame": { "x": 424, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 57.aseprite",
+    "frame": { "x": 530, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 58.aseprite",
+    "frame": { "x": 636, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 59.aseprite",
+    "frame": { "x": 742, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 60.aseprite",
+    "frame": { "x": 848, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 61.aseprite",
+    "frame": { "x": 742, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 62.aseprite",
+    "frame": { "x": 954, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 63.aseprite",
+    "frame": { "x": 742, "y": 516, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 64.aseprite",
+    "frame": { "x": 0, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 65.aseprite",
+    "frame": { "x": 106, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 66.aseprite",
+    "frame": { "x": 212, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 67.aseprite",
+    "frame": { "x": 318, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 68.aseprite",
+    "frame": { "x": 106, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 69.aseprite",
+    "frame": { "x": 212, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 70.aseprite",
+    "frame": { "x": 318, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 71.aseprite",
+    "frame": { "x": 212, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 72.aseprite",
+    "frame": { "x": 424, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 73.aseprite",
+    "frame": { "x": 212, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 74.aseprite",
+    "frame": { "x": 530, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 75.aseprite",
+    "frame": { "x": 636, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 76.aseprite",
+    "frame": { "x": 742, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 77.aseprite",
+    "frame": { "x": 848, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 78.aseprite",
+    "frame": { "x": 954, "y": 645, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 79.aseprite",
+    "frame": { "x": 0, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 80.aseprite",
+    "frame": { "x": 106, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 81.aseprite",
+    "frame": { "x": 0, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 82.aseprite",
+    "frame": { "x": 212, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 83.aseprite",
+    "frame": { "x": 0, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 84.aseprite",
+    "frame": { "x": 318, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 85.aseprite",
+    "frame": { "x": 106, "y": 258, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 86.aseprite",
+    "frame": { "x": 424, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 87.aseprite",
+    "frame": { "x": 530, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 88.aseprite",
+    "frame": { "x": 636, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 89.aseprite",
+    "frame": { "x": 742, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 90.aseprite",
+    "frame": { "x": 848, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 91.aseprite",
+    "frame": { "x": 742, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 92.aseprite",
+    "frame": { "x": 954, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 150
+   },
+   {
+    "filename": "Archer_Purlple 93.aseprite",
+    "frame": { "x": 742, "y": 774, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 94.aseprite",
+    "frame": { "x": 0, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 70
+   },
+   {
+    "filename": "Archer_Purlple 95.aseprite",
+    "frame": { "x": 106, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 96.aseprite",
+    "frame": { "x": 212, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 97.aseprite",
+    "frame": { "x": 318, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 98.aseprite",
+    "frame": { "x": 424, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 99.aseprite",
+    "frame": { "x": 530, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 100.aseprite",
+    "frame": { "x": 636, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 101.aseprite",
+    "frame": { "x": 742, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 102.aseprite",
+    "frame": { "x": 848, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 103.aseprite",
+    "frame": { "x": 954, "y": 903, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 500
+   },
+   {
+    "filename": "Archer_Purlple 104.aseprite",
+    "frame": { "x": 0, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 105.aseprite",
+    "frame": { "x": 106, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 106.aseprite",
+    "frame": { "x": 212, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 107.aseprite",
+    "frame": { "x": 318, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 108.aseprite",
+    "frame": { "x": 424, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 109.aseprite",
+    "frame": { "x": 530, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 110.aseprite",
+    "frame": { "x": 636, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   },
+   {
+    "filename": "Archer_Purlple 111.aseprite",
+    "frame": { "x": 742, "y": 1032, "w": 106, "h": 129 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 106, "h": 129 },
+    "sourceSize": { "w": 106, "h": 129 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.13-x64",
+  "image": "archer_purlple.png",
+  "format": "RGBA8888",
+  "size": { "w": 1060, "h": 1161 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Original", "from": 0, "to": 0, "direction": "forward", "color": "#f3ce52ff" },
+   { "name": "Idle", "from": 1, "to": 6, "direction": "forward", "color": "#57b9f2ff" },
+   { "name": "Run ", "from": 7, "to": 12, "direction": "forward", "color": "#6acd5bff" },
+   { "name": "Shoot Up", "from": 13, "to": 23, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Shoot Right Up", "from": 24, "to": 34, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Shoot Left Up", "from": 35, "to": 44, "direction": "forward", "color": "#000000ff" },
+   { "name": "Shoot Right", "from": 45, "to": 54, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Shoot Left", "from": 55, "to": 64, "direction": "forward", "color": "#000000ff" },
+   { "name": "Shoot Right Down", "from": 65, "to": 74, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Shoot Left Down", "from": 75, "to": 84, "direction": "forward", "color": "#000000ff" },
+   { "name": "Shoot Down", "from": 85, "to": 94, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Arrow_1", "from": 95, "to": 95, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Arrow_2", "from": 96, "to": 96, "direction": "forward", "color": "#d186dfff" },
+   { "name": "Dead", "from": 97, "to": 106, "direction": "forward", "color": "#000000ff" },
+   { "name": "Buried", "from": 107, "to": 111, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Shadow", "opacity": 255, "blendMode": "normal" },
+   { "name": "Body", "opacity": 255, "blendMode": "normal" },
+   { "name": "Head", "opacity": 255, "blendMode": "normal" },
+   { "name": "Flattened", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

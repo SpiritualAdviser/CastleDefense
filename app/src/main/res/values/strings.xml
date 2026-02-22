@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Castle defense</string>
+    <string name="app_name">Tower defense</string>
     <string name="house_red">house red</string>
     <string name="warrior">warrior</string>
     <string name="archer">archer</string>
